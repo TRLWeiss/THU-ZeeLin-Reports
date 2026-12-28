@@ -1,5 +1,15 @@
 [
     {
+        "id": "verifier-anchored-benchmark-study",
+        "title": "受验证器锚定的跨任务人工智能辅助算法实证研究",
+        "version": "1.0",
+        "date": "2026-12",
+        "category": "AI Agent",
+        "abstract": "罗雨果、沈阳（清华大学）研究了第三方如何核验 AI 辅助算法取得的公开成绩。以机械臂运动学为例，新模型在 8,192 个样本上比原最佳运行多判对 321 条。手稿对照 OpenML 的公开预测、MinMax Arena 的点集、Shape Packing 的拼装坐标和 ALPS-Bench 的隐藏测试评分，说明每种证据能支持哪些结论。首页附代码和复现材料链接。",
+        "coverUrl": "https://placehold.co/800x600/660874/FFFFFF/png?text=AI+Agent+1.0",
+        "pdfUrl": "./AI Agent/Verifier-Anchored-Benchmark-Study.pdf"
+    },
+    {
         "id": "ai-based-self-evolving-organization",
         "title": "AI-Based Self-Evolving Organization",
         "version": "1.0",
